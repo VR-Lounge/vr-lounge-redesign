@@ -708,3 +708,27 @@ h2{letter-spacing:-.032em}
 .rev-vk__cards{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(240px,300px);gap:14px;overflow-x:auto;padding:4px 2px 12px;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:var(--line) transparent;-webkit-overflow-scrolling:touch}
 .rev-vk__cards .rev-card__src{color:#7eb6ff}
 @media(max-width:900px){.rev-vk__cards{grid-auto-columns:minmax(78%,280px)}}
+
+/* ===== GTA 6: короткая новость после тикера, до «Зон» ===== */
+.gta{position:relative}
+.gta::before{content:"";position:absolute;left:50%;top:0;transform:translateX(-50%);width:min(680px,80%);height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,var(--cy) 20%,#c026d3 55%,#ff2d75 80%,transparent);box-shadow:0 0 18px #c026d3,0 0 6px var(--cy);opacity:.8}
+.gta__row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,80px);align-items:center}
+.gta__poster{margin:0;width:100%;max-width:420px;justify-self:center;border-radius:24px;overflow:hidden;background:var(--card);aspect-ratio:2/3;box-shadow:0 0 0 1.5px #ffffff1f,0 30px 80px -30px #c026d3cc,0 0 60px -20px #4de8ff66}
+.gta__poster img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.gta__h{font-size:clamp(30px,4.2vw,52px);line-height:1.05;margin:0 0 20px}
+.gta__lead{color:var(--mut);font-size:clamp(17px,1.4vw,20px);max-width:34em;margin:0 0 28px}
+.gta__txt .btn{min-height:56px;padding:0 32px;font-size:17px}
+@media(max-width:800px){
+ .gta__row{grid-template-columns:1fr;gap:22px}
+ .gta__poster{max-width:min(360px,86vw)}
+ .gta__txt{text-align:center}
+ .gta__lead{margin-inline:auto}
+ .gta__txt .btn{width:100%;max-width:360px}
+}
+@media(max-width:700px){
+ .gta.sec{padding:16px 0 0}
+ .gta__row{gap:16px}
+ .gta__poster{max-width:min(264px,76vw)}
+ .gta__h{margin-bottom:10px}
+ .gta__lead{margin-bottom:16px}
+}
