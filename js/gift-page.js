@@ -4,7 +4,7 @@
 
   var PHONE_TEL = "+79302244551";
   var PHONE_HUMAN = "8 930 224-45-51";
-  var SITE_URL = "https://vr-lounge.github.io/vr-lounge-redesign/";
+  var SITE_URL = "https://vr-lounge.ru/";
   var STATUS_LABELS = {
     draft: "Черновик",
     pending: "Ожидает оплату",
